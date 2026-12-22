@@ -1,6 +1,8 @@
 # Hi, I’m Christos 👋
 
-I’m a PhD candidate at the **University of Thessaly**. I use EEG and machine learning to study how blind and visually impaired people build mental maps and find their way.
+I’m a PhD candidate at the **University of Thessaly**. I use EEG and machine learning to study how blind and visually impaired people build mental maps.
+
+When I’m not studying how people find their way, I’m usually finding another reason to build software.
 
 ## Projects I built
 
@@ -37,9 +39,13 @@ I’m a PhD candidate at the **University of Thessaly**. I use EEG and machine l
   </tr>
 </table>
 
-**Tactile tools** · [Greek Braille Label Maker](https://christosbouronikos.github.io/BrailleLabelMaker/) · [TactileFloorplans](https://tactilefloorplans.cbouronikos.com/)<br>
-**More projects** · [DisplayShift](https://github.com/ChristosBouronikos/DisplayShift) · [PaperMatrix](https://github.com/ChristosBouronikos/PaperMatrix)<br>
-**NVDA add-ons** · [IBM SPSS Statistics](https://github.com/ChristosBouronikos/NVDA-SPSS-plugin) · [ATLAS.ti](https://github.com/ChristosBouronikos/NVDApluginAtlasTI)
+### More things I’ve built
+
+- **Accessibility** — [Greek Braille Label Maker](https://christosbouronikos.github.io/BrailleLabelMaker/) · [TactileFloorplans](https://tactilefloorplans.cbouronikos.com/)
+- **Productivity & research** — [DisplayShift](https://github.com/ChristosBouronikos/DisplayShift) · [PaperMatrix](https://github.com/ChristosBouronikos/PaperMatrix)
+- **NVDA add-ons** — [IBM SPSS Statistics](https://github.com/ChristosBouronikos/NVDA-SPSS-plugin) · [ATLAS.ti](https://github.com/ChristosBouronikos/NVDApluginAtlasTI)
+
+In **NVDA**, I fixed [repeated slide titles in PowerPoint](https://github.com/nvaccess/nvda/pull/20990) and restored [model-specific braille gestures](https://github.com/nvaccess/nvda/pull/20991).
 
 ---
 
