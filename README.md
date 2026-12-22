@@ -1,46 +1,46 @@
-# Hello there 👋
+# Hi, I’m Christos 👋
 
-I am **Christos Bouronikos**, a PhD student at the **University of Thessaly**. 
+I’m a PhD candidate at the **University of Thessaly**. I use EEG and machine learning to study how blind and visually impaired people build mental maps and find their way.
 
-My doctoral research focuses on **how people with visual impairment perceive and navigate space**, using  
-**EEG recordings**, advanced **signal processing**, and **machine learning** methods.
+## Projects I built
 
-I care deeply about **accessibility** and **digital accessibility**, and I aim for my research, tools, and data  
-workflows to support more inclusive technologies and environments for people with disabilities.
+<table>
+  <tr>
+    <td width="50%" valign="top">
+      <a href="https://github.com/ChristosBouronikos/Trefoil-Downloads"><img width="100%" src="assets/trefoil.png" alt="Trefoil — TeX engine written in Rust. Faster by design."></a><br>
+      <strong>Faster than or on par with every LaTeX engine tested</strong> in our <a href="https://github.com/ChristosBouronikos/Trefoil-Downloads#benchmarks">article and font benchmarks</a>.
+    </td>
+    <td width="50%" valign="top">
+      <a href="https://github.com/ChristosBouronikos/Torus-Downloads"><img width="100%" src="assets/torus.png" alt="Torus — LaTeX editor for Mac and iPad. Private by design. Local first."></a><br>
+      <strong>Fast offline compilation with Trefoil.</strong> Available for Mac and iPad Simulator.
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <a href="https://hapticroutes.cbouronikos.com/"><img width="100%" src="assets/hapticroutes.png" alt="HapticRoutes — a raised walking route on a tactile street map."></a><br>
+      Create <strong>3D-printable tactile maps</strong> for blind and visually impaired people.
+    </td>
+    <td width="50%" valign="top">
+      <a href="https://github.com/ChristosBouronikos/NVDA-Greek-Math"><img width="100%" src="assets/greek-math-reader.png" alt="Greek Math Reader — NVDA add-on. Άκου τα μαθηματικά στα ελληνικά."></a><br>
+      My goal is to make <strong>all math accessible in Greek</strong> for blind and visually impaired people.
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <a href="https://github.com/ChristosBouronikos/MathOCR-Releases"><img width="100%" src="assets/mathocr.png" alt="MathOCR for Windows — the same scanned equation in editable Word and LaTeX formats."></a><br>
+      <strong>Designed for exceptional accuracy</strong> in equation transcription. All OCR runs on your PC.
+    </td>
+    <td width="50%" valign="top">
+      <a href="https://chess.cbouronikos.com/"><img width="100%" src="assets/ariadne.png" alt="Ariadne — a free chess tutor with unlimited play."></a><br>
+      <strong>No subscriptions.</strong> Get help from a tutor and play against Stockfish or experimental Maia-3.
+    </td>
+  </tr>
+</table>
 
-I hold a **BSc in theoretical Mathematics** and an **MSc in Applied Informatics** from the Department of Electrical Engineering and Computer Engineering of the University of Thessaly.
-
-My work as a researcher is at the intersection of:
-
-- EEG signal processing and time–frequency analysis  
-- Spatial cognition and navigation in visually impaired populations 
-- Machine Learning and Deep Learning for neural data
-- Accessibility, digital accessibility, assistive technology, and inclusive design  
+**Tactile tools** · [Greek Braille Label Maker](https://christosbouronikos.github.io/BrailleLabelMaker/) · [TactileFloorplans](https://tactilefloorplans.cbouronikos.com/)<br>
+**More projects** · [DisplayShift](https://github.com/ChristosBouronikos/DisplayShift) · [PaperMatrix](https://github.com/ChristosBouronikos/PaperMatrix)<br>
+**NVDA add-ons** · [IBM SPSS Statistics](https://github.com/ChristosBouronikos/NVDA-SPSS-plugin) · [ATLAS.ti](https://github.com/ChristosBouronikos/NVDApluginAtlasTI)
 
 ---
 
-## Research interests
-
-- Neural correlates of spatial perception, mental mapping, and navigation in visual impairment  
-- Neural markers of navigation, attention, and cognitive load  
-- EEG methodology: preprocessing, artifact correction, time-frequency analysis, connectivity, and feature engineering  
-- Machine Learning and Deep Learning models for EEG and other physiological time series  
-- Quantifying cognitive load, attention, and task demands in realistic environments  
-- Accessible experimental design, inclusive human-computer interaction, digital accessibility, and assistive technologies  
-- Open, reproducible, and well documented research workflows in computational neuroscience  
-
----
-
-## Tools & skills
-
-- **Programming & analysis:** Python, R, MATLAB, SQL  
-- **Scientific computing:** NumPy, SciPy,pandas, scikit-learn, MNE-Python  
-- **Data & visualization:** ggplot2, matplotlib
-
----
-
-## Get in touch
-
-- LinkedIn: [christosbouronikos](https://www.linkedin.com/in/christosbouronikos)  
-- Email: [cbouronikos@uth.gr](mailto:cbouronikos@uth.gr) and [chrisbouronikos@gmail.com](mailto:chrisbouronikos@gmail.com)   
-- Support my work: [PayPal](https://paypal.me/christosbouronikos)
+[Email](mailto:cbouronikos@uth.gr) · [LinkedIn](https://www.linkedin.com/in/christosbouronikos) · [Support my work](https://paypal.me/christosbouronikos)
