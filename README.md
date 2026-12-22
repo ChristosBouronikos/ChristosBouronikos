@@ -43,4 +43,8 @@ I’m a PhD candidate at the **University of Thessaly**. I use EEG and machine l
 
 ---
 
-[Email](mailto:cbouronikos@uth.gr) · [LinkedIn](https://www.linkedin.com/in/christosbouronikos) · [Support my work](https://paypal.me/christosbouronikos)
+<p align="center">
+  <a href="mailto:cbouronikos@uth.gr"><img src="assets/email.svg" width="4%" height="20" align="absmiddle" alt="">&#8239;Email</a>&nbsp;
+  <a href="https://www.linkedin.com/in/christosbouronikos"><img src="assets/linkedin.svg" width="4%" height="18" align="absmiddle" alt="">&#8239;LinkedIn</a>&nbsp;
+  <a href="https://paypal.me/christosbouronikos"><img src="assets/paypal.svg" width="4%" height="20" align="absmiddle" alt="">&#8239;Support&#8239;my&#8239;work</a>
+</p>
